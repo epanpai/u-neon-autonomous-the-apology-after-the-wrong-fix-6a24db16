@@ -66,7 +66,7 @@ and on again", tanpa "works on my machine".
 - Catatan push: `gh repo create` pertama tidak menambahkan remote origin
   (push gagal "correct access rights"); remote HTTPS ditambahkan manual
   lalu push berhasil, HEAD terverifikasi via git ls-remote.
-- Commit v2: (diisi setelah commit BUILD_LOG lengkap ini)
+- Commit v2: a40700c8327318696d66ded2714a2fadf7fe94ec (BUILD_LOG lengkap; isi kode main.py identik v1)
 
 ## Kuota
 
